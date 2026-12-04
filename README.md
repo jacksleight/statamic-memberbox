@@ -30,7 +30,7 @@ This Statamic addon adds a few member related extras on top of Statamic’s exis
 
 ## Documentation
 
-[Memberbox Documentation](https://jacksleight.dev/docs/memberbox)
+[Memberbox Documentation](https://github.com/jacksleight/statamic-memberbox)
 
 <!-- statamic:hide -->
 
